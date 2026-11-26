@@ -102,7 +102,18 @@ Everything ends up on the **Overview** page, with a one-click text report you ca
 
 ### Download
 
-Grab `MouseKit.exe` from the **[latest release](../../releases/latest)** and run it. Windows 10 and 11 already include everything it needs.
+From the **[latest release](../../releases/latest)** pick one:
+
+| File | |
+|---|---|
+| **`MouseKit-Setup.exe`** | Installer – adds a desktop shortcut, a Start menu entry and an uninstaller. No admin rights needed |
+| `MouseKit.exe` | Portable – a single file, nothing to install |
+
+The installer asks for:
+
+- **Desktop shortcut** – ticked by default
+
+Windows 10 and 11 already include everything it needs. Your settings live in your home folder, so updating or uninstalling keeps them.
 
 > Windows SmartScreen may warn about an unsigned app the first time. Click **More info → Run anyway**, or build it yourself from source below.
 
